@@ -32,21 +32,21 @@ track memory use in general way and help you identify periods when your
 system is short of RAM and how bad it is. For more info, scroll down to
 “Overall system memory utilization info” section.
 
-\
 
 Example of output
 -----------------
 
 One example is better then ten lines of description {{{
 
-`  PID |   private/writ. mem |command                                                       10 Apr 11:30:22`\
-`      |  current |  change  |(might be truncated)                                         (waiting 1 min.)`\
-`18005 | 400.9 MB |    +     |/opt/firefox-10/firefox                                                      `\
-` 8530 |  91.0 MB |          |/usr/lib/virtualbox/VirtualBox --comment ArchLin --startvm 7ed0ed70-e8c6-4b8a`\
-` 3187 |  69.4 MB |          |tea                                                                          `\
-` 2663 |  57.6 MB |          |xfce4-terminal                                                               `\
-`30024 |  55.6 MB |          |/usr/lib/openoffice/program/soffice.bin -writer -splash-pipe=5               `\
-` 2724 |  51.3 MB |          |geany                                                                        `\
-`18253 |  47.8 MB |          |/opt/firefox-10/plugin-container /usr/lib/flashplayer-mozilla/libflashplayer.`\
-` 1726 |  26.7 MB |          |/usr/bin/X :0 -audit 0 -auth /var/lib/gdm/:0.Xauth -nolisten tcp vt7         `\
-` 1578 |  24.`
+```bash
+  PID |   private/writ. mem |command                                                       10 Apr 11:30:22
+      |  current |  change  |(might be truncated)                                         (waiting 1 min.)
+18005 | 400.9 MB |    +     |/opt/firefox-10/firefox                                                      
+ 8530 |  91.0 MB |          |/usr/lib/virtualbox/VirtualBox --comment ArchLin --startvm 7ed0ed70-e8c6-4b8a
+ 3187 |  69.4 MB |          |tea                                                                          
+ 2663 |  57.6 MB |          |xfce4-terminal                                                               
+30024 |  55.6 MB |          |/usr/lib/openoffice/program/soffice.bin -writer -splash-pipe=5               
+ 2724 |  51.3 MB |          |geany                                                                        
+18253 |  47.8 MB |          |/opt/firefox-10/plugin-container /usr/lib/flashplayer-mozilla/libflashplayer.
+ 1726 |  26.7 MB |          |/usr/bin/X :0 -audit 0 -auth /var/lib/gdm/:0.Xauth -nolisten tcp vt7         
+ 1578 |  24
