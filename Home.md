@@ -36,7 +36,7 @@ system is short of RAM and how bad it is. For more info, scroll down to
 Example of output
 -----------------
 
-One example is better then ten lines of description {{{
+One example is better then ten lines of description
 
 ```bash
   PID |   private/writ. mem |command                                                       10 Apr 11:30:22
