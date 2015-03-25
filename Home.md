@@ -154,7 +154,7 @@ Creating:    MemStat.png
 
 If no argument is given, it expects memtop.log file in current directory. Example of output: 
 
-http://memtop.googlecode.com/files/out.png
+![](https://raw.githubusercontent.com/MartinThoma/memtop/master/out.png)
 
 Obviously, nothing much special here. The box was idle most of time, just RAM utilization was growing steadily, this was caused by few instances of xfe leaking heappily. The drop on the end of graph happened when I killed those instances.
 
